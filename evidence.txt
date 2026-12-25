@@ -1,0 +1,10 @@
+Before | synthetic lab
+team                 777
+team/notes           666
+After | existing and newly created objects
+umask                0027
+team                 750
+team/notes           640
+team/new-file        640
+team/new-dir         750
+PASS | all six mode checks matched
